@@ -1,0 +1,6 @@
+C:/Users/dtn12/minidfs/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/dtn12/minidfs/build/CMakeFiles/ZERO_CHECK.dir
+C:/Users/dtn12/minidfs/build/src/common/CMakeFiles/common.dir
+C:/Users/dtn12/minidfs/build/src/client/CMakeFiles/client.dir
+C:/Users/dtn12/minidfs/build/src/node/CMakeFiles/node.dir
+C:/Users/dtn12/minidfs/build/src/master/CMakeFiles/master.dir

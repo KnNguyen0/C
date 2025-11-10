@@ -1,0 +1,11 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/dtn12/minidfs/build/cmake_install.cmake",
+		"C:/Users/dtn12/minidfs/build/src/common/cmake_install.cmake",
+		"C:/Users/dtn12/minidfs/build/src/client/cmake_install.cmake",
+		"C:/Users/dtn12/minidfs/build/src/node/cmake_install.cmake",
+		"C:/Users/dtn12/minidfs/build/src/master/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
